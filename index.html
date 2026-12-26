@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10131d"><meta name="description" content="Mingle — share ideas, moments and creativity.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/mingle.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css"><title>Mingle — Your little social space</title>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#home"><span class="brandmark">m</span><span>Mingle</span></a><div class="top-actions"><button class="icon-btn" id="themeBtn" aria-label="Toggle theme">◐</button><div class="avatar mini">A</div></div></header>
+<main class="shell" id="home">
+<aside class="sidebar"><div class="profile-card"><div class="avatar big">A</div><h3>Ankit</h3><p class="muted">Building something positive ✨</p><div class="stats"><span><b id="postCount">2</b><small>Posts</small></span><span><b>128</b><small>Followers</small></span><span><b>86</b><small>Following</small></span></div></div><nav class="nav"><a class="active" href="#home">⌂ <span>Home feed</span></a><a href="#create">＋ <span>Create post</span></a><a href="#community">◎ <span>Community</span></a></nav><div class="side-note"><b>Make it meaningful.</b><p>Share creativity, kindness and good ideas.</p></div></aside>
+<section class="content"><section class="welcome"><div><p class="eyebrow">YOUR SPACE, YOUR VOICE</p><h1>Good to see you<span>.</span></h1><p class="muted">A little place for ideas, moments and creativity.</p></div><div class="welcome-orb">✦</div></section>
+<section class="composer" id="create"><div class="compose-head"><div class="avatar">A</div><div><b>Create a moment</b><small class="muted">Keep it kind. Keep it real.</small></div></div><textarea id="postText" maxlength="280" placeholder="What's on your mind today? (max 280 characters)"></textarea><div class="compose-foot"><span id="charCount" class="muted">0 / 280</span><button id="postBtn" class="primary">Share post <span>↗</span></button></div></section>
+<div class="feed-head"><div><p class="eyebrow">THE COMMUNITY</p><h2>Your feed</h2></div><span class="live-pill"><i></i> Demo feed</span></div>
+<div id="feed" class="feed"></div>
+<section class="community" id="community"><div><p class="eyebrow">A NOTE FROM MINGLE</p><h2>Make the internet<br>feel a little better.</h2><p class="muted">Be respectful. Don't share private information. Report or block anything that makes you uncomfortable.</p></div><div class="community-icon">♡</div></section>
+<footer>© 2026 Mingle <span>Made for good moments.</span></footer>
+</section>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
